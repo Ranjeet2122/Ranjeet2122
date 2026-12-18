@@ -7,7 +7,7 @@
   <a href="https://github.com/Ranjeet2122?tab=repositories&amp;sort=stargazers"><img alt="Stars earned across my repositories" align="middle" src="https://img.shields.io/github/stars/Ranjeet2122?style=flat&amp;label=%E2%98%85%20Stars&amp;labelColor=192554&amp;color=ffda82"></a>
 </p>
 
-I lead a two-person team at **Urban Line Interiors** in Pune. I manage our social media channels, run **Meta Ads and Google Ads**, and build the software our staff use to follow up with prospective clients.
+I lead a two-person team at [Urban Line Interiors](https://urbanlineinteriors.com/) in Pune. I build web applications for an interior design business that runs its own factory. My work spans customer enquiries, project updates and factory logistics. I also manage social media and run **Meta Ads and Google Ads**.
 
 ## Selected projects
 
@@ -16,9 +16,9 @@ I lead a two-person team at **Urban Line Interiors** in Pune. I manage our socia
 <td width="50%" valign="top">
 <a href="https://urbanlineinteriors.com/"><img src="assets/urbanline.webp" alt="Urban Line Interiors website" width="100%"></a>
 <h3>Urban Line Interiors</h3>
-Built the company website and AURA, our internal CRM for leads and clients. I’m now building a factory logistics app.
+I built our public website and AURA, the internal platform staff use to manage leads and clients. I’m extending AURA with a separate client login.
 <br><br><strong>MERN · Business operations</strong><br>
-<a href="https://urbanlineinteriors.com/">Visit the website ↗</a>
+<a href="https://urbanlineinteriors.com/">urbanlineinteriors.com ↗</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://ranjeetbhagatprotifolio.netlify.app/#work"><img src="assets/nirmalnagar.webp" alt="NirmalNagar citizen portal preview" width="100%"></a>
@@ -29,6 +29,20 @@ Building a waste collection platform with four role-based views. The map compare
 </td>
 </tr>
 </table>
+
+### Urban Line Interiors · From enquiry to factory floor
+
+**Public website · Live**<br>
+I built [urbanlineinteriors.com](https://urbanlineinteriors.com/) end to end, including the frontend, backend and third-party integrations. Prospective clients can explore our work and get in touch.
+
+**AURA · In use by staff**<br>
+I built AURA for day-to-day operations. Staff sign in to manage enquiries, follow up with leads and keep track of client relationships. I continue to improve the platform as the team uses it.
+
+**Client portal · In development**<br>
+I’m adding a separate login to AURA so each client can sign in and see updates for their own interior project online. The goal is to make progress easy to check between conversations with our team.
+
+**Factory management · In development**<br>
+Urban Line operates its own factory. I built the first version of a separate application for the factory team and am continuing to develop its logistics and operations features.
 
 ### Gold Magicians · Client work
 
@@ -49,13 +63,12 @@ How do you avoid sending five notifications when five doses are due? ShotSure gr
 | **Social media management** | Manage the company’s social channels and showcase our interior design work. |
 | **Meta Ads & Google Ads** | Plan and run paid campaigns to attract website visitors and generate enquiries. |
 | **Performance marketing** | Track leads and cost per lead (CPL) to guide campaign adjustments. |
-| **Website & CRM** | Maintain the website and develop AURA so staff can track enquiries and manage client relationships. |
 
 ## Experience
 
 | Team | Role and work | Dates |
 | --- | --- | --- |
-| **Urban Line Interiors** | Full Stack Developer & Digital Lead · Web development, CRM, social media and paid campaigns | Oct 2026 – Present |
+| **Urban Line Interiors** | Full Stack Developer & Digital Lead · AURA CRM, client portal, factory logistics and digital marketing | Oct 2026 – Present |
 | **ANG Software** | Full Stack Developer · Led React frontends and integrated REST APIs | May 2025 – Sep 2026 |
 | **Kryzen Biotech** | Frontend Developer Intern · Turned client requirements into React components | Sep 2024 – May 2025 |
 | **Hudl India** | Analyst and Developer · Built dashboard features for sports performance analysis | Jan – Sep 2024 |
