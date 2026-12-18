@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300">
+<defs>
+<linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#09142b"/><stop offset="1" stop-color="#192554"/></linearGradient>
+<linearGradient id="glass" x2=".9" y2=".6"><stop stop-color="#65ffe1"/><stop offset="1" stop-color="#3a97fc"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1" fill="#abbaff" opacity=".26"/></pattern>
+<path id="layer" d="M-137 0 Q-144 -5 -134 -10 L-9 -68 Q0 -72 9 -68 L134 -10 Q144 -5 137 0 L10 60 Q0 65 -10 60Z"/>
+<path id="star" d="M0 -10Q1 -1 10 0Q1 1 0 10Q-1 1 -10 0Q-1 -1 0 -10" fill="#fcda91"/>
+</defs>
+<rect width="1080" height="300" rx="20" fill="url(#sky)"/>
+<rect x="590" width="490" height="300" rx="20" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="48" y="58" fill="#6bf4dc" font-size="17" font-weight="bold" letter-spacing="4">FULL STACK DEVELOPER</text>
+<text x="43" y="143" fill="#fafaff" font-size="82" font-weight="bold" letter-spacing="-3">Ranjit Bhagat</text>
+<text x="49" y="194" fill="#cbd8fa" font-size="26">React · Node.js · Express · MongoDB</text>
+<path stroke="#495779" d="M50 222H535"/>
+<text x="49" y="264" fill="#acbcdf" font-size="19">Pune, India</text>
+<circle cx="196" cy="257" r="5" fill="#68f6c8"/>
+<text x="212" y="264" fill="#94f6da" font-size="19">Open to full-stack and React roles</text>
+</g>
+<g fill="none" stroke="#7188db" stroke-width="1.5"><path d="M607 195h68l161-78 189 88h55M694 300v-46l276-130h56l54-27M610 0v39l125 60"/></g>
+<g fill="#92fff2"><circle cx="675" cy="195" r="4"/><circle cx="1026" cy="124" r="4"/><circle cx="610" cy="39" r="4"/></g>
+<g transform="translate(839 103)" stroke-width="2">
+<use href="#layer" y="106" fill="#323075" stroke="#ad8dfb"/>
+<use href="#layer" y="88" fill="#49399c" stroke="#a090ff"/>
+<use href="#layer" y="54" fill="#204ba5" stroke="#73aeff"/>
+<use href="#layer" y="15" fill="#1c637e" stroke="#50cde7"/>
+<use href="#layer" fill="url(#glass)" stroke="#a0ffea"/>
+<path d="M-38 -19L-70 -4 -38 11M38 -19L70 -4 38 11M16 -28L-16 21" stroke="#0b3356" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<use href="#star" x="685" y="70"/><use href="#star" x="998" y="45"/><use href="#star" x="979" y="244"/><use href="#star" x="636" y="247"/>
+</svg>

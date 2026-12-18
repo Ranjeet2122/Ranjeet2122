@@ -1,36 +1,64 @@
-# Ranjit Bhagat
+![Ranjit Bhagat · Full Stack Developer · MERN · Pune, India](assets/header.svg)
 
-**Full Stack Developer · React.js, Node.js & MongoDB**  
-Pune, India · [Portfolio](https://ranjeetbhagatprotifolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/ranjeetbhagat01/)
+<p align="center">
+  <a href="https://ranjeetbhagatprotifolio.netlify.app/"><strong>Portfolio ↗</strong></a>　 · 　
+  <a href="https://ranjeetbhagatprotifolio.netlify.app/Ranjit_Bhagat_Full_Stack_Developer_Resume.pdf"><strong>Résumé PDF ↓</strong></a>　 · 　
+  <a href="https://www.linkedin.com/in/ranjeetbhagat01/"><strong>LinkedIn ↗</strong></a>　 · 　
+  <a href="https://github.com/Ranjeet2122?tab=repositories&amp;sort=stargazers"><img alt="Stars earned across my repositories" align="middle" src="https://img.shields.io/github/stars/Ranjeet2122?style=flat&amp;label=%E2%98%85%20Stars&amp;labelColor=192554&amp;color=ffda82"></a>
+</p>
 
-I build web applications for teams that manage customer leads, bookings and field operations. At [Urban Line Interiors](https://urbanlineinteriors.com/), I lead a two-person team and built AURA, the internal CRM staff use to manage leads and clients.
+I lead a two-person team at **Urban Line Interiors** in Pune. I built our website and **AURA**, the internal CRM staff use to manage leads and clients. My next project brings factory logistics into a dedicated operations app.
 
-## Featured code · [ShotSure](https://github.com/Ranjeet2122/vaccination-tracker)
+## Selected projects
 
-A vaccination tracker with separate dashboards for parents, community health workers (ASHAs) and administrators. It uses React, Redux Toolkit, Express and MongoDB.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://urbanlineinteriors.com/"><img src="assets/urbanline.webp" alt="Urban Line Interiors website" width="100%"></a>
+<h3>Urban Line Interiors</h3>
+Built the public website end to end, including its backend and third-party integrations. Staff manage customer relationships separately in AURA.
+<br><br><strong>MERN · Business operations</strong><br>
+<a href="https://urbanlineinteriors.com/">Visit the website ↗</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://ranjeetbhagatprotifolio.netlify.app/#work"><img src="assets/nirmalnagar.webp" alt="NirmalNagar citizen portal preview" width="100%"></a>
+<h3>NirmalNagar</h3>
+Building a waste collection platform with four role-based views. The map compares planned routes with GPS tracks to flag missed pickups.
+<br><br><strong>React · Leaflet · Node.js</strong><br>
+<a href="https://ranjeetbhagatprotifolio.netlify.app/#work">View development preview ↗</a>
+</td>
+</tr>
+</table>
 
-**How do you avoid sending a parent five reminders when five doses are due?** ShotSure groups reminders by child, checks the notification history and adjusts the interval according to priority. A daily job creates in-app notifications with templates in English, Hindi and Marathi.
+### Gold Magicians · Client work
 
-| Explore the implementation | What to look for |
-| --- | --- |
-| [React route guard](https://github.com/Ranjeet2122/vaccination-tracker/blob/main/client/src/components/ProtectedRoute.jsx) | How the UI handles signed-out users and temporary passwords |
-| [API routes](https://github.com/Ranjeet2122/vaccination-tracker/blob/main/server/src/routes/index.js) · [Middleware](https://github.com/Ranjeet2122/vaccination-tracker/blob/main/server/src/middleware/auth.js) | How Express checks JWTs and restricts routes by role |
-| [Daily job](https://github.com/Ranjeet2122/vaccination-tracker/blob/main/server/src/jobs/dailyCheck.job.js) · [Reminder service](https://github.com/Ranjeet2122/vaccination-tracker/blob/main/server/src/services/reminder.service.js) | How the scheduler and notification logic work together |
+Built course booking, student dashboards and an admin panel. Integrated **Razorpay** with server-side signature verification and webhooks. Automated deployments to Cloudflare Pages with GitHub Actions.
 
-## Selected work
+[Project overview](https://ranjeetbhagatprotifolio.netlify.app/#work) · [Public launch page](https://www.goldmagician.com/)
 
-**Gold Magicians · Client project**  
-Built course booking, student dashboards and an admin panel. Integrated Razorpay checkout with server-side signature verification and webhooks, and automated deployments with GitHub Actions and Cloudflare Pages.
+### [ShotSure](https://github.com/Ranjeet2122/vaccination-tracker) · Public source code
 
-**NirmalNagar · In development**  
-I'm building a municipal waste management platform that brings citizen complaints, vehicle tracking and collection routes into one system. The map interface uses React and Leaflet.
+How do you avoid sending five notifications when five doses are due? ShotSure groups records by child, checks notification history and creates one in-app reminder in English, Hindi or Marathi.
 
-[View project screenshots and work history →](https://ranjeetbhagatprotifolio.netlify.app/#work)
+[React route guard](https://github.com/Ranjeet2122/vaccination-tracker/blob/main/client/src/components/ProtectedRoute.jsx) → [Express authorization](https://github.com/Ranjeet2122/vaccination-tracker/blob/main/server/src/middleware/auth.js) → [Reminder service](https://github.com/Ranjeet2122/vaccination-tracker/blob/main/server/src/services/reminder.service.js)
 
-## Tools I use
+## Experience
 
-- **Frontend** · JavaScript, React, Redux Toolkit, Tailwind CSS, Leaflet
-- **Backend** · Node.js, Express, REST APIs, JWT, MongoDB, Mongoose, MySQL
-- **Delivery** · Git, GitHub Actions, Cloudflare Pages, VPS deployments
+| Team | Role and work | Dates |
+| --- | --- | --- |
+| **Urban Line Interiors** | Full Stack Developer & Digital Lead · CRM, web and factory operations | Oct 2026 – Present |
+| **ANG Software** | Full Stack Developer · Led React frontends and integrated REST APIs | May 2025 – Sep 2026 |
+| **Kryzen Biotech** | Frontend Developer Intern · Turned client requirements into React components | Sep 2024 – May 2025 |
+| **Hudl India** | Analyst and Developer · Built dashboard features for sports performance analysis | Jan – Sep 2024 |
 
-Open to full-stack and React developer roles. [Connect on LinkedIn](https://www.linkedin.com/in/ranjeetbhagat01/).
+**Education** · PG-DAC, C-DAC at IACSD Pune · B.Tech, Electronics and Telecommunication Engineering
+
+## Technology stack
+
+![React, Redux, JavaScript, Tailwind, Node.js, Express, MongoDB, MySQL, Git, GitHub Actions and Cloudflare](https://skillicons.dev/icons?i=react,redux,js,tailwind,nodejs,express,mongodb,mysql,git,githubactions,cloudflare)
+
+**Frontend** · React, Redux Toolkit, JavaScript, Tailwind CSS, Leaflet<br>
+**API & data** · Node.js, Express, REST, JWT, MongoDB, Mongoose, MySQL<br>
+**Delivery** · GitHub Actions, Cloudflare Pages, VPS deployments
+
+[Browse my repositories](https://github.com/Ranjeet2122?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/ranjeetbhagat01/)
