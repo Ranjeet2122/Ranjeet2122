@@ -1,4 +1,4 @@
-![Ranjit Bhagat · Full Stack Developer · MERN · Pune, India](assets/header.svg)
+![Ranjit Bhagat · Full Stack Developer & Digital Lead · Pune, India](assets/header.svg)
 
 <p align="center">
   <a href="https://ranjeetbhagatprotifolio.netlify.app/"><strong>Portfolio ↗</strong></a>　 · 　
@@ -7,7 +7,7 @@
   <a href="https://github.com/Ranjeet2122?tab=repositories&amp;sort=stargazers"><img alt="Stars earned across my repositories" align="middle" src="https://img.shields.io/github/stars/Ranjeet2122?style=flat&amp;label=%E2%98%85%20Stars&amp;labelColor=192554&amp;color=ffda82"></a>
 </p>
 
-I lead a two-person team at **Urban Line Interiors** in Pune. I built our website and **AURA**, the internal CRM staff use to manage leads and clients. My next project brings factory logistics into a dedicated operations app.
+I lead a two-person team at **Urban Line Interiors** in Pune. I manage our social media channels, run **Meta Ads and Google Ads**, and build the software our staff use to follow up with prospective clients.
 
 ## Selected projects
 
@@ -16,7 +16,7 @@ I lead a two-person team at **Urban Line Interiors** in Pune. I built our websit
 <td width="50%" valign="top">
 <a href="https://urbanlineinteriors.com/"><img src="assets/urbanline.webp" alt="Urban Line Interiors website" width="100%"></a>
 <h3>Urban Line Interiors</h3>
-Built the public website end to end, including its backend and third-party integrations. Staff manage customer relationships separately in AURA.
+Built the company website and AURA, our internal CRM for leads and clients. I’m now building a factory logistics app.
 <br><br><strong>MERN · Business operations</strong><br>
 <a href="https://urbanlineinteriors.com/">Visit the website ↗</a>
 </td>
@@ -42,11 +42,20 @@ How do you avoid sending five notifications when five doses are due? ShotSure gr
 
 [React route guard](https://github.com/Ranjeet2122/vaccination-tracker/blob/main/client/src/components/ProtectedRoute.jsx) → [Express authorization](https://github.com/Ranjeet2122/vaccination-tracker/blob/main/server/src/middleware/auth.js) → [Reminder service](https://github.com/Ranjeet2122/vaccination-tracker/blob/main/server/src/services/reminder.service.js)
 
+## Digital marketing at Urban Line Interiors
+
+| Area | What I do |
+| --- | --- |
+| **Social media management** | Manage the company’s social channels and showcase our interior design work. |
+| **Meta Ads & Google Ads** | Plan and run paid campaigns to attract website visitors and generate enquiries. |
+| **Performance marketing** | Track leads and cost per lead (CPL) to guide campaign adjustments. |
+| **Website & CRM** | Maintain the website and develop AURA so staff can track enquiries and manage client relationships. |
+
 ## Experience
 
 | Team | Role and work | Dates |
 | --- | --- | --- |
-| **Urban Line Interiors** | Full Stack Developer & Digital Lead · CRM, web and factory operations | Oct 2026 – Present |
+| **Urban Line Interiors** | Full Stack Developer & Digital Lead · Web development, CRM, social media and paid campaigns | Oct 2026 – Present |
 | **ANG Software** | Full Stack Developer · Led React frontends and integrated REST APIs | May 2025 – Sep 2026 |
 | **Kryzen Biotech** | Frontend Developer Intern · Turned client requirements into React components | Sep 2024 – May 2025 |
 | **Hudl India** | Analyst and Developer · Built dashboard features for sports performance analysis | Jan – Sep 2024 |

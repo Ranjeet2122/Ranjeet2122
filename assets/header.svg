@@ -9,7 +9,7 @@
 <rect width="1080" height="300" rx="20" fill="url(#sky)"/>
 <rect x="590" width="490" height="300" rx="20" fill="url(#dots)"/>
 <g font-family="Arial,Helvetica,sans-serif">
-<text x="48" y="58" fill="#6bf4dc" font-size="17" font-weight="bold" letter-spacing="4">FULL STACK DEVELOPER</text>
+<text x="48" y="58" fill="#6bf4dc" font-size="17" font-weight="bold" letter-spacing="2.6">FULL STACK DEVELOPER &amp; DIGITAL LEAD</text>
 <text x="43" y="143" fill="#fafaff" font-size="82" font-weight="bold" letter-spacing="-3">Ranjit Bhagat</text>
 <text x="49" y="194" fill="#cbd8fa" font-size="26">React · Node.js · Express · MongoDB</text>
 <path stroke="#495779" d="M50 222H535"/>
