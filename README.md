@@ -1,4 +1,4 @@
-![Ranjit Bhagat · Full Stack Developer & Digital Lead · Pune, India](assets/header.svg)
+![Ranjit Bhagat · Full Stack Developer & Digital Lead · Pune, India](assets/dual-role.svg)
 
 <p align="center">
   <a href="https://ranjeetbhagatprotifolio.netlify.app/"><strong>Portfolio ↗</strong></a>　 · 　
